@@ -1,0 +1,101 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@400;700&display=swap');
+
+.card-link {
+  text-decoration: none;
+  color: inherit;
+}
+
+.card {
+  width: 295px;
+  height: 400px;
+  border-radius: 16px;
+  overflow: hidden;
+  background-color: #F3F3F3; /* серый фон */
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.1);
+  font-family: 'Roboto Condensed', sans-serif;
+  transition: 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+}
+
+/* Изображение */
+.card-image {
+  width: 100%;
+  height: 240px;
+  background: #D9D9D9; /* светло-серый блок под фото */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  margin: 0;
+}
+
+.card-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Контент */
+.card-content {
+  padding: 12px 16px 16px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;             /* добавили ровный отступ между текстом и кнопкой */
+}
+
+.card-btn {
+  width: 50%;           
+  padding: 10px 0;
+  background-color: #00963D;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  margin: 0;             
+  align-self: flex-start; 
+  transition: 0.2s ease;
+  margin-left: 15px;
+}
+
+/* Цена */
+.card-price {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 700;
+  color: black;
+}
+
+/* Название */
+.card-name {
+  margin: 0;
+  font-size: 14px;
+  color: #555;
+}
+.card-btn:hover {
+  background-color: #007a30;
+  transform: scale(1.03);
+}
+
+/* Адаптив */
+@media (max-width: 768px) {
+  .card {
+    width: 100%;
+    height: auto;
+  }
+
+  .card-image {
+    height: 200px;
+  }
+
+  .card-btn {
+    width: 100%;
+  }
+}
