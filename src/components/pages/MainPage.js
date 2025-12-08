@@ -34,8 +34,8 @@ const MainPage = ({ adding }) => {
     const loadCategories = async () => {
       try {
         const [burgerCatData, drinkCatData] = await Promise.all([
-          axios.get('https://a57e29c422a5fd0e.mokky.dev/categoryburger'),
-          axios.get('https://a57e29c422a5fd0e.mokky.dev/categorydrink')
+          axios.get('https://089ea2db3fd3b3d0.mokky.dev/burgervich'),
+          axios.get('https://089ea2db3fd3b3d0.mokky.dev/sushnyak')
         ]);
         setBurgerCategories(burgerCatData.data);
         setDrinkCategories(drinkCatData.data);
@@ -55,8 +55,8 @@ const MainPage = ({ adding }) => {
         setDrinks([]);
         
         const [burgersData, drinksData] = await Promise.all([
-          axios.get('https://a57e29c422a5fd0e.mokky.dev/burger'),
-          axios.get('https://a57e29c422a5fd0e.mokky.dev/drinks')
+          axios.get('https://089ea2db3fd3b3d0.mokky.dev/burgervich'),
+          axios.get('https://089ea2db3fd3b3d0.mokky.dev/sushnyak')
         ]);
         
         setBurgers(burgersData.data);
